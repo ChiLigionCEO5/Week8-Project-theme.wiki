@@ -2,7 +2,7 @@
 
 * Cat Meow - The cat meows when the player alert the cat. (https://freesound.org/people/InspectorJ/sounds/415209/)
 
-* Mice die sound - The sound is needed to alert they player that he/she has lost a life or a turn. (https://freesound.org/people/psychentist/sounds/168567/)
+* Lose a Turn - The sound is needed to alert they player that he/she has lost a life or a turn. (https://freesound.org/people/FxKid2/sounds/367625/)
 
 * Background Music - To add rhythm to the game while the player is playing. (https://freesound.org/people/Sunsai/sounds/415804/)
 
